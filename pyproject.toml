@@ -1,5 +1,5 @@
 [project]
-name = "fastapi-mcp-sse"
+name = "iflow-mcp_fastapi-mcp-sse"
 version = "0.1.0"
 description = "A working example to create a FastAPI server with SSE-based MCP support"
 readme = "README.md"
